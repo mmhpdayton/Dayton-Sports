@@ -1,7 +1,7 @@
 {
   "version": "robust-v1",
   "season": 2026,
-  "generatedAt": "2026-11-28 02:14 PM CT",
+  "generatedAt": "2026-11-28 07:21 PM CT",
   "teams": [
     {
       "id": "payton",
@@ -5061,7 +5061,7 @@
       "name": "Notre Dame",
       "abbr": "ND",
       "color": "#c99700",
-      "record": "10-1",
+      "record": "11-1",
       "context": "#4 AP · #5 Coaches",
       "homePriority": 7,
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
@@ -5310,7 +5310,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "JMA Wireless Dome",
-          "detail": "https://www.espn.com/college-football/game?gameId=401858314",
+          "detail": "https://www.espn.com/college-football/game/_/gameId/401858314/notre-dame-syracuse",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 52.0, 'displayValue': '52'}",
