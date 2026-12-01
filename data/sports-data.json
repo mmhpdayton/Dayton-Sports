@@ -1,7 +1,7 @@
 {
   "version": "robust-v1",
   "season": 2026,
-  "generatedAt": "2026-11-30 09:57 AM CT",
+  "generatedAt": "2026-12-01 12:31 AM CT",
   "teams": [
     {
       "id": "payton",
@@ -6969,7 +6969,7 @@
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 1,
         "team": "Cornhuskers",
-        "record": "29-0",
+        "record": "31-0",
         "previous": 1,
         "firstPlaceVotes": 63
       },
@@ -6977,32 +6977,32 @@
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 2,
         "team": "Panthers",
-        "record": "27-1",
+        "record": "29-1",
         "previous": 2,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 3,
-        "team": "Mustangs",
-        "record": "24-4",
+        "team": "Cardinals",
+        "record": "28-4",
         "previous": 4,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 4,
-        "team": "Cardinals",
-        "record": "26-4",
+        "team": "Wildcats",
+        "record": "23-5",
         "previous": 5,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 5,
-        "team": "Wildcats",
-        "record": "21-5",
-        "previous": 6,
+        "team": "Mustangs",
+        "record": "25-5",
+        "previous": 3,
         "firstPlaceVotes": 0
       },
       {
@@ -7010,38 +7010,38 @@
         "rank": 6,
         "team": "Gators",
         "record": "23-3",
-        "previous": 3,
+        "previous": 6,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 7,
-        "team": "Nittany Lions",
-        "record": "23-5",
-        "previous": 7,
+        "team": "Badgers",
+        "record": "22-8",
+        "previous": 8,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 8,
-        "team": "Badgers",
-        "record": "21-7",
+        "team": "Sun Devils",
+        "record": "25-4",
         "previous": 9,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 9,
-        "team": "Sun Devils",
-        "record": "23-4",
-        "previous": 8,
+        "team": "Nittany Lions",
+        "record": "23-6",
+        "previous": 7,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 10,
         "team": "Cougars",
-        "record": "23-2",
+        "record": "25-2",
         "previous": 10,
         "firstPlaceVotes": 0
       },
@@ -7049,7 +7049,7 @@
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 11,
         "team": "Volunteers",
-        "record": "22-5",
+        "record": "22-6",
         "previous": 11,
         "firstPlaceVotes": 0
       },
@@ -7057,8 +7057,8 @@
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 12,
         "team": "Boilermakers",
-        "record": "20-8",
-        "previous": 13,
+        "record": "20-9",
+        "previous": 12,
         "firstPlaceVotes": 0
       },
       {
@@ -7066,14 +7066,14 @@
         "rank": 13,
         "team": "Ducks",
         "record": "23-5",
-        "previous": 12,
+        "previous": 13,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 14,
         "team": "Commodores",
-        "record": "22-3",
+        "record": "22-4",
         "previous": 14,
         "firstPlaceVotes": 0
       },
@@ -7089,7 +7089,7 @@
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 16,
         "team": "Jayhawks",
-        "record": "20-6",
+        "record": "21-7",
         "previous": 16,
         "firstPlaceVotes": 0
       },
@@ -7097,7 +7097,7 @@
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 17,
         "team": "Horned Frogs",
-        "record": "20-7",
+        "record": "21-8",
         "previous": 17,
         "firstPlaceVotes": 0
       },
@@ -7105,32 +7105,32 @@
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 18,
         "team": "Golden Gophers",
-        "record": "17-9",
+        "record": "18-9",
         "previous": 18,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 19,
-        "team": "Tar Heels",
-        "record": "20-6",
+        "team": "Hoosiers",
+        "record": "17-11",
         "previous": 21,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 20,
-        "team": "Bears",
-        "record": "17-9",
-        "previous": 20,
+        "team": "Tar Heels",
+        "record": "20-8",
+        "previous": 19,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 21,
-        "team": "Hoosiers",
-        "record": "17-11",
-        "previous": 23,
+        "team": "Bears",
+        "record": "18-10",
+        "previous": 20,
         "firstPlaceVotes": 0
       },
       {
@@ -7138,7 +7138,7 @@
         "rank": 22,
         "team": "Aggies",
         "record": "16-12",
-        "previous": 19,
+        "previous": 22,
         "firstPlaceVotes": 0
       },
       {
@@ -7146,14 +7146,14 @@
         "rank": 23,
         "team": "Huskies",
         "record": "19-9",
-        "previous": 22,
+        "previous": 23,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 24,
         "team": "Cardinal",
-        "record": "19-9",
+        "record": "20-10",
         "previous": 24,
         "firstPlaceVotes": 0
       },
@@ -7163,262 +7163,6 @@
         "team": "Bruins",
         "record": "18-11",
         "previous": 25,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 1,
-        "team": "Wildcats",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 1,
-        "team": "Cardinals",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 1,
-        "team": "Cornhuskers",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 1,
-        "team": "Panthers",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 2,
-        "team": "Gators",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 2,
-        "team": "Mustangs",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 2,
-        "team": "Badgers",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 2,
-        "team": "Nittany Lions",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 3,
-        "team": "Sun Devils",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 3,
-        "team": "Ducks",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 3,
-        "team": "Cougars",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 3,
-        "team": "Commodores",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 4,
-        "team": "Volunteers",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 4,
-        "team": "Horned Frogs",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 4,
-        "team": "Boilermakers",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 4,
-        "team": "Jayhawks",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 5,
-        "team": "Bears",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 5,
-        "team": "Longhorns",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 5,
-        "team": "Tar Heels",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 5,
-        "team": "Golden Gophers",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 6,
-        "team": "Aggies",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 6,
-        "team": "Tigers",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 6,
-        "team": "Hoosiers",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 6,
-        "team": "Bruins",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 7,
-        "team": "Bluejays",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 7,
-        "team": "Fighting Illini",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 7,
-        "team": "Hilltoppers",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 7,
-        "team": "Cardinal",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 8,
-        "team": "Huskies",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 8,
-        "team": "Golden Eagles",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 8,
-        "team": "Hurricanes",
-        "record": "0-0",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "NCAA Women's Volleyball Tournament Seedings",
-        "rank": 8,
-        "team": "Spartans",
-        "record": "0-0",
-        "previous": 0,
         "firstPlaceVotes": 0
       }
     ]
