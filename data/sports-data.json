@@ -1,7 +1,7 @@
 {
   "version": "robust-v1",
   "season": 2026,
-  "generatedAt": "2026-12-01 12:31 AM CT",
+  "generatedAt": "2026-12-01 09:28 PM CT",
   "teams": [
     {
       "id": "payton",
@@ -4840,7 +4840,7 @@
           "start": "2026-12-03T19:00:00-06:00",
           "opp": "New Hampshire Wildcats",
           "ha": "HOME",
-          "tv": "",
+          "tv": "ESPN+",
           "venue": "UW Field House",
           "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401933331",
           "status": "scheduled",
@@ -5651,7 +5651,7 @@
           "start": "2026-12-06T12:00:00-06:00",
           "opp": "New Orleans Saints",
           "ha": "AWAY",
-          "tv": "",
+          "tv": "ESPN2 / ESPN+ / FOX",
           "venue": "Caesars Superdome",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873099/packers-saints",
           "status": "scheduled",
@@ -5695,7 +5695,7 @@
           "start": "2026-12-20T12:00:00-06:00",
           "opp": "Miami Dolphins",
           "ha": "HOME",
-          "tv": "",
+          "tv": "ESPN2 / ESPNU / ESPN+",
           "venue": "Lambeau Field",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873133/dolphins-packers",
           "status": "scheduled",
@@ -6085,7 +6085,7 @@
           "start": "2026-12-19T19:20:00-06:00",
           "opp": "Chicago Bears",
           "ha": "HOME",
-          "tv": "",
+          "tv": "ESPN+",
           "venue": "Highmark Stadium",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873126/bears-bills",
           "status": "scheduled",
@@ -6455,7 +6455,7 @@
           "start": "2026-12-13T12:00:00-06:00",
           "opp": "Philadelphia Eagles",
           "ha": "AWAY",
-          "tv": "",
+          "tv": "ESPN / ESPN+ / FOX",
           "venue": "Lincoln Financial Field",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873114/colts-eagles",
           "status": "scheduled",
@@ -6477,7 +6477,7 @@
           "start": "2026-12-20T12:00:00-06:00",
           "opp": "Tennessee Titans",
           "ha": "AWAY",
-          "tv": "",
+          "tv": "ESPN2 / ESPNU / ESPN+",
           "venue": "Nissan Stadium",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873131/colts-titans",
           "status": "scheduled",
@@ -6563,6 +6563,206 @@
   ],
   "rankings": {
     "cfb": [
+      {
+        "poll": "Playoff Committee Rankings",
+        "rank": 1,
+        "team": "Bulldogs",
+        "record": "11-1",
+        "previous": 1,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "Playoff Committee Rankings",
+        "rank": 2,
+        "team": "Utes",
+        "record": "12-0",
+        "previous": 2,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "Playoff Committee Rankings",
+        "rank": 3,
+        "team": "Longhorns",
+        "record": "10-2",
+        "previous": 3,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "Playoff Committee Rankings",
+        "rank": 4,
+        "team": "Fighting Irish",
+        "record": "11-1",
+        "previous": 4,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "Playoff Committee Rankings",
+        "rank": 5,
+        "team": "Volunteers",
+        "record": "10-2",
+        "previous": 5,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "Playoff Committee Rankings",
+        "rank": 6,
+        "team": "Hurricanes",
+        "record": "11-1",
+        "previous": 7,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "Playoff Committee Rankings",
+        "rank": 7,
+        "team": "Demon Deacons",
+        "record": "11-1",
+        "previous": 8,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "Playoff Committee Rankings",
+        "rank": 8,
+        "team": "Cougars",
+        "record": "10-2",
+        "previous": 10,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "Playoff Committee Rankings",
+        "rank": 9,
+        "team": "Red Raiders",
+        "record": "11-1",
+        "previous": 11,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "Playoff Committee Rankings",
+        "rank": 10,
+        "team": "Hawkeyes",
+        "record": "10-2",
+        "previous": 13,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "Playoff Committee Rankings",
+        "rank": 11,
+        "team": "Hoosiers",
+        "record": "10-2",
+        "previous": 14,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "Playoff Committee Rankings",
+        "rank": 12,
+        "team": "Trojans",
+        "record": "9-3",
+        "previous": 15,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "Playoff Committee Rankings",
+        "rank": 13,
+        "team": "Crimson Tide",
+        "record": "9-3",
+        "previous": 6,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "Playoff Committee Rankings",
+        "rank": 14,
+        "team": "Bruins",
+        "record": "10-2",
+        "previous": 9,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "Playoff Committee Rankings",
+        "rank": 15,
+        "team": "Sooners",
+        "record": "8-4",
+        "previous": 17,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "Playoff Committee Rankings",
+        "rank": 16,
+        "team": "Wildcats",
+        "record": "9-3",
+        "previous": 16,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "Playoff Committee Rankings",
+        "rank": 17,
+        "team": "Ducks",
+        "record": "8-4",
+        "previous": 12,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "Playoff Committee Rankings",
+        "rank": 18,
+        "team": "Cougars",
+        "record": "9-3",
+        "previous": 18,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "Playoff Committee Rankings",
+        "rank": 19,
+        "team": "Gators",
+        "record": "8-4",
+        "previous": 20,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "Playoff Committee Rankings",
+        "rank": 20,
+        "team": "Buckeyes",
+        "record": "8-4",
+        "previous": 21,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "Playoff Committee Rankings",
+        "rank": 21,
+        "team": "Rebels",
+        "record": "8-4",
+        "previous": 22,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "Playoff Committee Rankings",
+        "rank": 22,
+        "team": "Huskies",
+        "record": "8-4",
+        "previous": 24,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "Playoff Committee Rankings",
+        "rank": 23,
+        "team": "Tigers",
+        "record": "8-4",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "Playoff Committee Rankings",
+        "rank": 24,
+        "team": "Wildcats",
+        "record": "8-4",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "Playoff Committee Rankings",
+        "rank": 25,
+        "team": "Badgers",
+        "record": "8-4",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
       {
         "poll": "AP Top 25",
         "rank": 1,
@@ -7326,6 +7526,18 @@
         "diff": "-3"
       },
       {
+        "team": "Coventry City",
+        "abbr": "COV",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+        "w": "5",
+        "l": "8",
+        "t": "0",
+        "pct": "",
+        "gp": "13",
+        "points": "15",
+        "diff": "-9"
+      },
+      {
         "team": "Nottingham Forest",
         "abbr": "NFO",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
@@ -7342,24 +7554,12 @@
         "abbr": "IPS",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
         "w": "3",
-        "l": "6",
+        "l": "7",
         "t": "3",
         "pct": "",
-        "gp": "12",
+        "gp": "13",
         "points": "12",
-        "diff": "-7"
-      },
-      {
-        "team": "Coventry City",
-        "abbr": "COV",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-        "w": "4",
-        "l": "8",
-        "t": "0",
-        "pct": "",
-        "gp": "12",
-        "points": "12",
-        "diff": "-11"
+        "diff": "-9"
       },
       {
         "team": "Fulham",
