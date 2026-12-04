@@ -1,7 +1,7 @@
 {
   "version": "robust-v1",
   "season": 2026,
-  "generatedAt": "2026-12-02 08:58 PM CT",
+  "generatedAt": "2026-12-03 10:01 PM CT",
   "teams": [
     {
       "id": "payton",
@@ -4843,16 +4843,15 @@
           "tv": "",
           "venue": "UW Field House",
           "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401933331",
-          "status": "scheduled",
+          "status": "final",
           "_score": {
-            "our": "",
-            "opp": "",
+            "our": "3",
+            "opp": "0",
             "live": false,
-            "final": false,
-            "clock": "",
-            "period": ""
+            "final": true
           },
-          "event": "NCAA Women's Volleyball Championship - First Round"
+          "event": "NCAA Women's Volleyball Championship - First Round",
+          "result": "W 3–0"
         }
       ]
     },
@@ -7385,6 +7384,262 @@
         "record": "18-11",
         "previous": 25,
         "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 1,
+        "team": "Wildcats",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 1,
+        "team": "Cardinals",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 1,
+        "team": "Cornhuskers",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 1,
+        "team": "Panthers",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 2,
+        "team": "Gators",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 2,
+        "team": "Mustangs",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 2,
+        "team": "Badgers",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 2,
+        "team": "Nittany Lions",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 3,
+        "team": "Sun Devils",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 3,
+        "team": "Ducks",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 3,
+        "team": "Cougars",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 3,
+        "team": "Commodores",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 4,
+        "team": "Volunteers",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 4,
+        "team": "Horned Frogs",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 4,
+        "team": "Boilermakers",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 4,
+        "team": "Jayhawks",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 5,
+        "team": "Bears",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 5,
+        "team": "Longhorns",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 5,
+        "team": "Tar Heels",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 5,
+        "team": "Golden Gophers",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 6,
+        "team": "Aggies",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 6,
+        "team": "Tigers",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 6,
+        "team": "Hoosiers",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 6,
+        "team": "Bruins",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 7,
+        "team": "Bluejays",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 7,
+        "team": "Fighting Illini",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 7,
+        "team": "Hilltoppers",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 7,
+        "team": "Cardinal",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 8,
+        "team": "Huskies",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 8,
+        "team": "Golden Eagles",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 8,
+        "team": "Hurricanes",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "NCAA Women's Volleyball Tournament Seedings",
+        "rank": 8,
+        "team": "Spartans",
+        "record": "0-0",
+        "previous": 0,
+        "firstPlaceVotes": 0
       }
     ]
   },
@@ -7475,6 +7730,18 @@
         "diff": "+6"
       },
       {
+        "team": "Tottenham Hotspur",
+        "abbr": "TOT",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+        "w": "5",
+        "l": "4",
+        "t": "4",
+        "pct": "",
+        "gp": "13",
+        "points": "19",
+        "diff": "+3"
+      },
+      {
         "team": "Chelsea",
         "abbr": "CHE",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
@@ -7507,18 +7774,6 @@
         "t": "6",
         "pct": "",
         "gp": "13",
-        "points": "18",
-        "diff": "+3"
-      },
-      {
-        "team": "Tottenham Hotspur",
-        "abbr": "TOT",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-        "w": "5",
-        "l": "4",
-        "t": "3",
-        "pct": "",
-        "gp": "12",
         "points": "18",
         "diff": "+3"
       },
@@ -7571,6 +7826,18 @@
         "diff": "-5"
       },
       {
+        "team": "Fulham",
+        "abbr": "FUL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+        "w": "2",
+        "l": "5",
+        "t": "6",
+        "pct": "",
+        "gp": "13",
+        "points": "12",
+        "diff": "-3"
+      },
+      {
         "team": "Ipswich Town",
         "abbr": "IPS",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
@@ -7581,18 +7848,6 @@
         "gp": "13",
         "points": "12",
         "diff": "-9"
-      },
-      {
-        "team": "Fulham",
-        "abbr": "FUL",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-        "w": "2",
-        "l": "5",
-        "t": "5",
-        "pct": "",
-        "gp": "12",
-        "points": "11",
-        "diff": "-3"
       },
       {
         "team": "Sunderland",
