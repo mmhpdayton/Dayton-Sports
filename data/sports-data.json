@@ -1,7 +1,7 @@
 {
   "version": "robust-v1",
   "season": 2026,
-  "generatedAt": "2026-12-05 05:51 AM CT",
+  "generatedAt": "2026-12-05 01:50 PM CT",
   "teams": [
     {
       "id": "payton",
@@ -4860,11 +4860,32 @@
       "name": "Liverpool",
       "abbr": "LFC",
       "color": "#d00027",
-      "record": "7-4-2",
+      "record": "7-4-3",
       "context": "Premier League",
       "homePriority": 6,
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
       "schedule": [
+        {
+          "id": "401879213",
+          "date": "Dec 5",
+          "time": "6:30 AM CT",
+          "start": "2026-12-05T06:30:00-06:00",
+          "opp": "Chelsea",
+          "ha": "AWAY",
+          "tv": "",
+          "venue": "Stamford Bridge",
+          "detail": "https://www.espn.com/soccer/match/_/gameId/401879213/liverpool-chelsea",
+          "status": "scheduled",
+          "_score": {
+            "our": "{'$ref': 'http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/eng.1/events/401879213/competitions/401879213/competitors/364/scores/38?lang=en&region=us', 'value': 0.0, 'displayValue': '0', 'winner': False, 'source': {'id': '38', 'description': 'SA.ENVOY'}}",
+            "opp": "{'$ref': 'http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/eng.1/events/401879213/competitions/401879213/competitors/363/scores/38?lang=en&region=us', 'value': 3.0, 'displayValue': '3', 'winner': True, 'source': {'id': '38', 'description': 'SA.ENVOY'}}",
+            "live": false,
+            "final": false,
+            "clock": "",
+            "period": ""
+          },
+          "event": "event-ingest-note"
+        },
         {
           "id": "401879219",
           "date": "Dec 2",
@@ -5671,7 +5692,7 @@
           "start": "2026-12-06T12:00:00-06:00",
           "opp": "New Orleans Saints",
           "ha": "AWAY",
-          "tv": "",
+          "tv": "ESPN2 / ESPN+ / FOX",
           "venue": "Caesars Superdome",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873099/packers-saints",
           "status": "scheduled",
@@ -5715,7 +5736,7 @@
           "start": "2026-12-20T12:00:00-06:00",
           "opp": "Miami Dolphins",
           "ha": "HOME",
-          "tv": "",
+          "tv": "ESPN2 / ESPNU / ESPN+",
           "venue": "Lambeau Field",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873133/dolphins-packers",
           "status": "scheduled",
@@ -5737,7 +5758,7 @@
           "start": "2026-12-25T12:00:00-06:00",
           "opp": "Chicago Bears",
           "ha": "AWAY",
-          "tv": "",
+          "tv": "ESPN / ABC / FOX",
           "venue": "Soldier Field",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873141/packers-bears",
           "status": "scheduled",
@@ -6105,7 +6126,7 @@
           "start": "2026-12-19T19:20:00-06:00",
           "opp": "Chicago Bears",
           "ha": "HOME",
-          "tv": "",
+          "tv": "ESPN+",
           "venue": "Highmark Stadium",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873126/bears-bills",
           "status": "scheduled",
@@ -6127,7 +6148,7 @@
           "start": "2026-12-25T15:30:00-06:00",
           "opp": "Denver Broncos",
           "ha": "AWAY",
-          "tv": "",
+          "tv": "ESPN / ABC / FOX",
           "venue": "Empower Field at Mile High",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873142/bills-broncos",
           "status": "scheduled",
@@ -6475,7 +6496,7 @@
           "start": "2026-12-13T12:00:00-06:00",
           "opp": "Philadelphia Eagles",
           "ha": "AWAY",
-          "tv": "",
+          "tv": "ESPN / ESPN+ / FOX",
           "venue": "Lincoln Financial Field",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873114/colts-eagles",
           "status": "scheduled",
@@ -6497,7 +6518,7 @@
           "start": "2026-12-20T12:00:00-06:00",
           "opp": "Tennessee Titans",
           "ha": "AWAY",
-          "tv": "",
+          "tv": "ESPN2 / ESPNU / ESPN+",
           "venue": "Nissan Stadium",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873131/colts-titans",
           "status": "scheduled",
@@ -7674,12 +7695,12 @@
         "abbr": "LIV",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
         "w": "7",
-        "l": "2",
+        "l": "3",
         "t": "4",
         "pct": "",
-        "gp": "13",
+        "gp": "14",
         "points": "25",
-        "diff": "+9"
+        "diff": "+6"
       },
       {
         "team": "Brighton & Hove Albion",
@@ -7687,23 +7708,47 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
         "w": "7",
         "l": "4",
-        "t": "2",
+        "t": "3",
         "pct": "",
-        "gp": "13",
-        "points": "23",
+        "gp": "14",
+        "points": "24",
         "diff": "+16"
+      },
+      {
+        "team": "Leeds United",
+        "abbr": "LEE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+        "w": "6",
+        "l": "3",
+        "t": "5",
+        "pct": "",
+        "gp": "14",
+        "points": "23",
+        "diff": "+7"
+      },
+      {
+        "team": "Chelsea",
+        "abbr": "CHE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+        "w": "7",
+        "l": "6",
+        "t": "1",
+        "pct": "",
+        "gp": "14",
+        "points": "22",
+        "diff": "+3"
       },
       {
         "team": "AFC Bournemouth",
         "abbr": "BOU",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
         "w": "6",
-        "l": "3",
+        "l": "4",
         "t": "4",
         "pct": "",
-        "gp": "13",
+        "gp": "14",
         "points": "22",
-        "diff": "+5"
+        "diff": "+3"
       },
       {
         "team": "Brentford",
@@ -7718,16 +7763,16 @@
         "diff": "+13"
       },
       {
-        "team": "Leeds United",
-        "abbr": "LEE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+        "team": "Hull City",
+        "abbr": "HUL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
         "w": "5",
         "l": "3",
-        "t": "5",
+        "t": "6",
         "pct": "",
-        "gp": "13",
-        "points": "20",
-        "diff": "+6"
+        "gp": "14",
+        "points": "21",
+        "diff": "+5"
       },
       {
         "team": "Tottenham Hotspur",
@@ -7742,18 +7787,6 @@
         "diff": "+3"
       },
       {
-        "team": "Chelsea",
-        "abbr": "CHE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-        "w": "6",
-        "l": "6",
-        "t": "1",
-        "pct": "",
-        "gp": "13",
-        "points": "19",
-        "diff": "0"
-      },
-      {
         "team": "Newcastle United",
         "abbr": "NEW",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
@@ -7766,27 +7799,15 @@
         "diff": "-1"
       },
       {
-        "team": "Hull City",
-        "abbr": "HUL",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-        "w": "4",
-        "l": "3",
-        "t": "6",
-        "pct": "",
-        "gp": "13",
-        "points": "18",
-        "diff": "+3"
-      },
-      {
         "team": "Aston Villa",
         "abbr": "AVL",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
         "w": "4",
         "l": "3",
-        "t": "6",
+        "t": "7",
         "pct": "",
-        "gp": "13",
-        "points": "18",
+        "gp": "14",
+        "points": "19",
         "diff": "-2"
       },
       {
@@ -7806,12 +7827,12 @@
         "abbr": "COV",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
         "w": "5",
-        "l": "8",
+        "l": "9",
         "t": "0",
         "pct": "",
-        "gp": "13",
+        "gp": "14",
         "points": "15",
-        "diff": "-9"
+        "diff": "-11"
       },
       {
         "team": "Nottingham Forest",
@@ -7819,10 +7840,10 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
         "w": "3",
         "l": "6",
-        "t": "4",
+        "t": "5",
         "pct": "",
-        "gp": "13",
-        "points": "13",
+        "gp": "14",
+        "points": "14",
         "diff": "-5"
       },
       {
@@ -7842,12 +7863,24 @@
         "abbr": "IPS",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
         "w": "3",
-        "l": "7",
+        "l": "8",
         "t": "3",
         "pct": "",
-        "gp": "13",
+        "gp": "14",
         "points": "12",
-        "diff": "-9"
+        "diff": "-10"
+      },
+      {
+        "team": "Manchester United",
+        "abbr": "MAN",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+        "w": "2",
+        "l": "7",
+        "t": "5",
+        "pct": "",
+        "gp": "14",
+        "points": "11",
+        "diff": "-12"
       },
       {
         "team": "Sunderland",
@@ -7862,27 +7895,15 @@
         "diff": "-12"
       },
       {
-        "team": "Manchester United",
-        "abbr": "MAN",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-        "w": "1",
-        "l": "7",
-        "t": "5",
-        "pct": "",
-        "gp": "13",
-        "points": "8",
-        "diff": "-14"
-      },
-      {
         "team": "Crystal Palace",
         "abbr": "CRY",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
         "w": "2",
         "l": "10",
-        "t": "1",
+        "t": "2",
         "pct": "",
-        "gp": "13",
-        "points": "7",
+        "gp": "14",
+        "points": "8",
         "diff": "-17"
       }
     ],
