@@ -1,7 +1,7 @@
 {
   "version": "robust-v1",
   "season": 2026,
-  "generatedAt": "2026-12-05 01:50 PM CT",
+  "generatedAt": "2026-12-05 07:27 PM CT",
   "teams": [
     {
       "id": "payton",
@@ -5692,7 +5692,7 @@
           "start": "2026-12-06T12:00:00-06:00",
           "opp": "New Orleans Saints",
           "ha": "AWAY",
-          "tv": "ESPN2 / ESPN+ / FOX",
+          "tv": "",
           "venue": "Caesars Superdome",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873099/packers-saints",
           "status": "scheduled",
@@ -5736,7 +5736,7 @@
           "start": "2026-12-20T12:00:00-06:00",
           "opp": "Miami Dolphins",
           "ha": "HOME",
-          "tv": "ESPN2 / ESPNU / ESPN+",
+          "tv": "",
           "venue": "Lambeau Field",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873133/dolphins-packers",
           "status": "scheduled",
@@ -5758,7 +5758,7 @@
           "start": "2026-12-25T12:00:00-06:00",
           "opp": "Chicago Bears",
           "ha": "AWAY",
-          "tv": "ESPN / ABC / FOX",
+          "tv": "",
           "venue": "Soldier Field",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873141/packers-bears",
           "status": "scheduled",
@@ -6126,7 +6126,7 @@
           "start": "2026-12-19T19:20:00-06:00",
           "opp": "Chicago Bears",
           "ha": "HOME",
-          "tv": "ESPN+",
+          "tv": "",
           "venue": "Highmark Stadium",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873126/bears-bills",
           "status": "scheduled",
@@ -6148,7 +6148,7 @@
           "start": "2026-12-25T15:30:00-06:00",
           "opp": "Denver Broncos",
           "ha": "AWAY",
-          "tv": "ESPN / ABC / FOX",
+          "tv": "",
           "venue": "Empower Field at Mile High",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873142/bills-broncos",
           "status": "scheduled",
@@ -6496,7 +6496,7 @@
           "start": "2026-12-13T12:00:00-06:00",
           "opp": "Philadelphia Eagles",
           "ha": "AWAY",
-          "tv": "ESPN / ESPN+ / FOX",
+          "tv": "",
           "venue": "Lincoln Financial Field",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873114/colts-eagles",
           "status": "scheduled",
@@ -6518,7 +6518,7 @@
           "start": "2026-12-20T12:00:00-06:00",
           "opp": "Tennessee Titans",
           "ha": "AWAY",
-          "tv": "ESPN2 / ESPNU / ESPN+",
+          "tv": "",
           "venue": "Nissan Stadium",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873131/colts-titans",
           "status": "scheduled",
@@ -7684,10 +7684,10 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
         "w": "8",
         "l": "3",
-        "t": "2",
+        "t": "3",
         "pct": "",
-        "gp": "13",
-        "points": "26",
+        "gp": "14",
+        "points": "27",
         "diff": "+10"
       },
       {
@@ -7727,6 +7727,18 @@
         "diff": "+7"
       },
       {
+        "team": "Brentford",
+        "abbr": "BRE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+        "w": "5",
+        "l": "2",
+        "t": "7",
+        "pct": "",
+        "gp": "14",
+        "points": "22",
+        "diff": "+13"
+      },
+      {
         "team": "Chelsea",
         "abbr": "CHE",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
@@ -7749,18 +7761,6 @@
         "gp": "14",
         "points": "22",
         "diff": "+3"
-      },
-      {
-        "team": "Brentford",
-        "abbr": "BRE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-        "w": "5",
-        "l": "2",
-        "t": "6",
-        "pct": "",
-        "gp": "13",
-        "points": "21",
-        "diff": "+13"
       },
       {
         "team": "Hull City",
