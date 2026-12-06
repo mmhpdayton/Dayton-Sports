@@ -1,7 +1,7 @@
 {
   "version": "robust-v1",
   "season": 2026,
-  "generatedAt": "2026-12-06 03:17 AM CT",
+  "generatedAt": "2026-12-06 11:59 AM CT",
   "teams": [
     {
       "id": "payton",
@@ -6605,387 +6605,283 @@
   "rankings": {
     "cfb": [
       {
-        "poll": "Playoff Committee Rankings",
+        "poll": "College Football Playoff Seedings",
         "rank": 1,
         "team": "Bulldogs",
-        "record": "11-1",
-        "previous": 1,
+        "record": "12-1",
+        "previous": 0,
         "firstPlaceVotes": 0
       },
       {
-        "poll": "Playoff Committee Rankings",
+        "poll": "College Football Playoff Seedings",
         "rank": 2,
         "team": "Utes",
-        "record": "12-0",
-        "previous": 2,
+        "record": "13-0",
+        "previous": 0,
         "firstPlaceVotes": 0
       },
       {
-        "poll": "Playoff Committee Rankings",
+        "poll": "College Football Playoff Seedings",
         "rank": 3,
+        "team": "Fighting Irish",
+        "record": "11-1",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "College Football Playoff Seedings",
+        "rank": 4,
+        "team": "Demon Deacons",
+        "record": "12-1",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "College Football Playoff Seedings",
+        "rank": 5,
         "team": "Longhorns",
+        "record": "10-3",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "College Football Playoff Seedings",
+        "rank": 6,
+        "team": "Volunteers",
         "record": "10-2",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "College Football Playoff Seedings",
+        "rank": 7,
+        "team": "Hurricanes",
+        "record": "11-2",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "College Football Playoff Seedings",
+        "rank": 8,
+        "team": "Cougars",
+        "record": "10-2",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "College Football Playoff Seedings",
+        "rank": 9,
+        "team": "Hoosiers",
+        "record": "11-2",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "College Football Playoff Seedings",
+        "rank": 10,
+        "team": "Red Raiders",
+        "record": "11-2",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "College Football Playoff Seedings",
+        "rank": 11,
+        "team": "Hawkeyes",
+        "record": "10-2",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "College Football Playoff Seedings",
+        "rank": 12,
+        "team": "Broncos",
+        "record": "11-2",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "AP Top 25",
+        "rank": 1,
+        "team": "Bulldogs",
+        "record": "12-1",
+        "previous": 1,
+        "firstPlaceVotes": 57
+      },
+      {
+        "poll": "AP Top 25",
+        "rank": 2,
+        "team": "Utes",
+        "record": "13-0",
+        "previous": 2,
+        "firstPlaceVotes": 9
+      },
+      {
+        "poll": "AP Top 25",
+        "rank": 3,
+        "team": "Fighting Irish",
+        "record": "11-1",
         "previous": 3,
         "firstPlaceVotes": 0
       },
       {
-        "poll": "Playoff Committee Rankings",
+        "poll": "AP Top 25",
         "rank": 4,
-        "team": "Fighting Irish",
-        "record": "11-1",
-        "previous": 4,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "Playoff Committee Rankings",
-        "rank": 5,
-        "team": "Volunteers",
-        "record": "10-2",
-        "previous": 5,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "Playoff Committee Rankings",
-        "rank": 6,
-        "team": "Hurricanes",
-        "record": "11-1",
+        "team": "Demon Deacons",
+        "record": "12-1",
         "previous": 7,
         "firstPlaceVotes": 0
       },
       {
-        "poll": "Playoff Committee Rankings",
-        "rank": 7,
-        "team": "Demon Deacons",
-        "record": "11-1",
-        "previous": 8,
+        "poll": "AP Top 25",
+        "rank": 5,
+        "team": "Longhorns",
+        "record": "10-3",
+        "previous": 5,
         "firstPlaceVotes": 0
       },
       {
-        "poll": "Playoff Committee Rankings",
-        "rank": 8,
-        "team": "Cougars",
+        "poll": "AP Top 25",
+        "rank": 6,
+        "team": "Hurricanes",
+        "record": "11-2",
+        "previous": 4,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "AP Top 25",
+        "rank": 7,
+        "team": "Volunteers",
         "record": "10-2",
+        "previous": 6,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "AP Top 25",
+        "rank": 8,
+        "team": "Hoosiers",
+        "record": "11-2",
         "previous": 10,
         "firstPlaceVotes": 0
       },
       {
-        "poll": "Playoff Committee Rankings",
+        "poll": "AP Top 25",
         "rank": 9,
         "team": "Red Raiders",
-        "record": "11-1",
+        "record": "11-2",
+        "previous": 8,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "AP Top 25",
+        "rank": 10,
+        "team": "Cougars",
+        "record": "10-2",
+        "previous": 9,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "AP Top 25",
+        "rank": 11,
+        "team": "Hawkeyes",
+        "record": "10-2",
         "previous": 11,
         "firstPlaceVotes": 0
       },
       {
-        "poll": "Playoff Committee Rankings",
-        "rank": 10,
-        "team": "Hawkeyes",
-        "record": "10-2",
+        "poll": "AP Top 25",
+        "rank": 12,
+        "team": "Trojans",
+        "record": "9-3",
+        "previous": 12,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "AP Top 25",
+        "rank": 13,
+        "team": "Crimson Tide",
+        "record": "9-3",
         "previous": 13,
         "firstPlaceVotes": 0
       },
       {
-        "poll": "Playoff Committee Rankings",
-        "rank": 11,
-        "team": "Hoosiers",
-        "record": "10-2",
+        "poll": "AP Top 25",
+        "rank": 14,
+        "team": "Wildcats",
+        "record": "9-3",
         "previous": 14,
         "firstPlaceVotes": 0
       },
       {
-        "poll": "Playoff Committee Rankings",
-        "rank": 12,
-        "team": "Trojans",
-        "record": "9-3",
+        "poll": "AP Top 25",
+        "rank": 15,
+        "team": "Bruins",
+        "record": "10-3",
         "previous": 15,
         "firstPlaceVotes": 0
       },
       {
-        "poll": "Playoff Committee Rankings",
-        "rank": 13,
-        "team": "Crimson Tide",
+        "poll": "AP Top 25",
+        "rank": 16,
+        "team": "Cougars",
         "record": "9-3",
-        "previous": 6,
+        "previous": 16,
         "firstPlaceVotes": 0
       },
       {
-        "poll": "Playoff Committee Rankings",
-        "rank": 14,
-        "team": "Bruins",
-        "record": "10-2",
-        "previous": 9,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "Playoff Committee Rankings",
-        "rank": 15,
+        "poll": "AP Top 25",
+        "rank": 17,
         "team": "Sooners",
         "record": "8-4",
         "previous": 17,
         "firstPlaceVotes": 0
       },
       {
-        "poll": "Playoff Committee Rankings",
-        "rank": 16,
-        "team": "Wildcats",
-        "record": "9-3",
-        "previous": 16,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "Playoff Committee Rankings",
-        "rank": 17,
-        "team": "Ducks",
-        "record": "8-4",
-        "previous": 12,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "Playoff Committee Rankings",
+        "poll": "AP Top 25",
         "rank": 18,
-        "team": "Cougars",
-        "record": "9-3",
+        "team": "Gators",
+        "record": "8-4",
         "previous": 18,
         "firstPlaceVotes": 0
       },
       {
-        "poll": "Playoff Committee Rankings",
+        "poll": "AP Top 25",
         "rank": 19,
-        "team": "Gators",
-        "record": "8-4",
-        "previous": 20,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "Playoff Committee Rankings",
-        "rank": 20,
-        "team": "Buckeyes",
-        "record": "8-4",
-        "previous": 21,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "Playoff Committee Rankings",
-        "rank": 21,
-        "team": "Rebels",
-        "record": "8-4",
-        "previous": 22,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "Playoff Committee Rankings",
-        "rank": 22,
         "team": "Huskies",
-        "record": "8-4",
-        "previous": 24,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "Playoff Committee Rankings",
-        "rank": 23,
-        "team": "Tigers",
-        "record": "8-4",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "Playoff Committee Rankings",
-        "rank": 24,
-        "team": "Wildcats",
-        "record": "8-4",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "Playoff Committee Rankings",
-        "rank": 25,
-        "team": "Badgers",
-        "record": "8-4",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AP Top 25",
-        "rank": 1,
-        "team": "Bulldogs",
-        "record": "11-1",
-        "previous": 1,
-        "firstPlaceVotes": 58
-      },
-      {
-        "poll": "AP Top 25",
-        "rank": 2,
-        "team": "Utes",
-        "record": "12-0",
-        "previous": 2,
-        "firstPlaceVotes": 12
-      },
-      {
-        "poll": "AP Top 25",
-        "rank": 3,
-        "team": "Fighting Irish",
-        "record": "11-1",
-        "previous": 3,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AP Top 25",
-        "rank": 4,
-        "team": "Hurricanes",
-        "record": "11-1",
-        "previous": 4,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AP Top 25",
-        "rank": 5,
-        "team": "Longhorns",
-        "record": "10-2",
-        "previous": 5,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AP Top 25",
-        "rank": 6,
-        "team": "Volunteers",
-        "record": "10-2",
-        "previous": 7,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AP Top 25",
-        "rank": 7,
-        "team": "Demon Deacons",
-        "record": "11-1",
-        "previous": 8,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AP Top 25",
-        "rank": 8,
-        "team": "Red Raiders",
-        "record": "11-1",
-        "previous": 9,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AP Top 25",
-        "rank": 9,
-        "team": "Cougars",
-        "record": "10-2",
-        "previous": 11,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AP Top 25",
-        "rank": 10,
-        "team": "Hoosiers",
-        "record": "10-2",
-        "previous": 12,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AP Top 25",
-        "rank": 11,
-        "team": "Hawkeyes",
-        "record": "10-2",
-        "previous": 13,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AP Top 25",
-        "rank": 12,
-        "team": "Trojans",
-        "record": "9-3",
-        "previous": 15,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AP Top 25",
-        "rank": 13,
-        "team": "Crimson Tide",
-        "record": "9-3",
-        "previous": 6,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AP Top 25",
-        "rank": 14,
-        "team": "Wildcats",
-        "record": "9-3",
-        "previous": 16,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AP Top 25",
-        "rank": 15,
-        "team": "Bruins",
-        "record": "10-2",
-        "previous": 10,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AP Top 25",
-        "rank": 16,
-        "team": "Cougars",
-        "record": "9-3",
-        "previous": 17,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AP Top 25",
-        "rank": 17,
-        "team": "Sooners",
         "record": "8-4",
         "previous": 19,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AP Top 25",
-        "rank": 18,
-        "team": "Gators",
+        "rank": 20,
+        "team": "Ducks",
+        "record": "8-4",
+        "previous": 21,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "AP Top 25",
+        "rank": 21,
+        "team": "Broncos",
+        "record": "11-2",
+        "previous": 23,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "AP Top 25",
+        "rank": 22,
+        "team": "Buckeyes",
         "record": "8-4",
         "previous": 20,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AP Top 25",
-        "rank": 19,
-        "team": "Huskies",
-        "record": "8-4",
-        "previous": 0,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AP Top 25",
-        "rank": 20,
-        "team": "Buckeyes",
+        "rank": 23,
+        "team": "Tigers",
         "record": "8-4",
         "previous": 25,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AP Top 25",
-        "rank": 21,
-        "team": "Ducks",
-        "record": "8-4",
-        "previous": 14,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AP Top 25",
-        "rank": 22,
-        "team": "Flames",
-        "record": "11-1",
-        "previous": 21,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AP Top 25",
-        "rank": 23,
-        "team": "Broncos",
-        "record": "10-2",
-        "previous": 22,
         "firstPlaceVotes": 0
       },
       {
@@ -6993,14 +6889,14 @@
         "rank": 24,
         "team": "Rebels",
         "record": "8-4",
-        "previous": 23,
+        "previous": 24,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AP Top 25",
         "rank": 25,
-        "team": "Tigers",
-        "record": "8-4",
+        "team": "Lobos",
+        "record": "11-2",
         "previous": 0,
         "firstPlaceVotes": 0
       },
@@ -7008,7 +6904,7 @@
         "poll": "AFCA Coaches Poll",
         "rank": 1,
         "team": "Bulldogs",
-        "record": "11-1",
+        "record": "12-1",
         "previous": 1,
         "firstPlaceVotes": 61
       },
@@ -7016,9 +6912,9 @@
         "poll": "AFCA Coaches Poll",
         "rank": 2,
         "team": "Utes",
-        "record": "12-0",
+        "record": "13-0",
         "previous": 2,
-        "firstPlaceVotes": 10
+        "firstPlaceVotes": 8
       },
       {
         "poll": "AFCA Coaches Poll",
@@ -7031,15 +6927,15 @@
       {
         "poll": "AFCA Coaches Poll",
         "rank": 4,
-        "team": "Hurricanes",
-        "record": "11-1",
-        "previous": 4,
+        "team": "Demon Deacons",
+        "record": "12-1",
+        "previous": 7,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AFCA Coaches Poll",
         "rank": 5,
-        "team": "Longhorns",
+        "team": "Volunteers",
         "record": "10-2",
         "previous": 6,
         "firstPlaceVotes": 0
@@ -7047,33 +6943,33 @@
       {
         "poll": "AFCA Coaches Poll",
         "rank": 6,
-        "team": "Volunteers",
-        "record": "10-2",
-        "previous": 7,
+        "team": "Hurricanes",
+        "record": "11-2",
+        "previous": 4,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AFCA Coaches Poll",
         "rank": 7,
-        "team": "Demon Deacons",
-        "record": "11-1",
-        "previous": 8,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AFCA Coaches Poll",
-        "rank": 8,
-        "team": "Red Raiders",
-        "record": "11-1",
+        "team": "Hoosiers",
+        "record": "11-2",
         "previous": 9,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AFCA Coaches Poll",
+        "rank": 8,
+        "team": "Longhorns",
+        "record": "10-3",
+        "previous": 5,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "AFCA Coaches Poll",
         "rank": 9,
-        "team": "Hoosiers",
-        "record": "10-2",
-        "previous": 12,
+        "team": "Red Raiders",
+        "record": "11-2",
+        "previous": 8,
         "firstPlaceVotes": 0
       },
       {
@@ -7081,7 +6977,7 @@
         "rank": 10,
         "team": "Cougars",
         "record": "10-2",
-        "previous": 11,
+        "previous": 10,
         "firstPlaceVotes": 0
       },
       {
@@ -7089,7 +6985,7 @@
         "rank": 11,
         "team": "Hawkeyes",
         "record": "10-2",
-        "previous": 13,
+        "previous": 11,
         "firstPlaceVotes": 0
       },
       {
@@ -7097,7 +6993,7 @@
         "rank": 12,
         "team": "Trojans",
         "record": "9-3",
-        "previous": 15,
+        "previous": 12,
         "firstPlaceVotes": 0
       },
       {
@@ -7105,15 +7001,15 @@
         "rank": 13,
         "team": "Crimson Tide",
         "record": "9-3",
-        "previous": 5,
+        "previous": 13,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AFCA Coaches Poll",
         "rank": 14,
         "team": "Bruins",
-        "record": "10-2",
-        "previous": 10,
+        "record": "10-3",
+        "previous": 14,
         "firstPlaceVotes": 0
       },
       {
@@ -7121,7 +7017,7 @@
         "rank": 15,
         "team": "Wildcats",
         "record": "9-3",
-        "previous": 16,
+        "previous": 15,
         "firstPlaceVotes": 0
       },
       {
@@ -7129,7 +7025,7 @@
         "rank": 16,
         "team": "Cougars",
         "record": "9-3",
-        "previous": 17,
+        "previous": 16,
         "firstPlaceVotes": 0
       },
       {
@@ -7137,7 +7033,7 @@
         "rank": 17,
         "team": "Rebels",
         "record": "8-4",
-        "previous": 19,
+        "previous": 17,
         "firstPlaceVotes": 0
       },
       {
@@ -7145,7 +7041,7 @@
         "rank": 18,
         "team": "Sooners",
         "record": "8-4",
-        "previous": 22,
+        "previous": 18,
         "firstPlaceVotes": 0
       },
       {
@@ -7153,39 +7049,39 @@
         "rank": 19,
         "team": "Gators",
         "record": "8-4",
-        "previous": 20,
+        "previous": 19,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AFCA Coaches Poll",
         "rank": 20,
-        "team": "Buckeyes",
+        "team": "Ducks",
         "record": "8-4",
-        "previous": 0,
+        "previous": 21,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AFCA Coaches Poll",
         "rank": 21,
-        "team": "Ducks",
+        "team": "Huskies",
         "record": "8-4",
-        "previous": 14,
+        "previous": 22,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AFCA Coaches Poll",
         "rank": 22,
-        "team": "Huskies",
+        "team": "Buckeyes",
         "record": "8-4",
-        "previous": 0,
+        "previous": 20,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AFCA Coaches Poll",
         "rank": 23,
         "team": "Broncos",
-        "record": "10-2",
-        "previous": 21,
+        "record": "11-2",
+        "previous": 23,
         "firstPlaceVotes": 0
       },
       {
@@ -7193,7 +7089,7 @@
         "rank": 24,
         "team": "Wildcats",
         "record": "8-4",
-        "previous": 25,
+        "previous": 24,
         "firstPlaceVotes": 0
       },
       {
@@ -7201,7 +7097,7 @@
         "rank": 25,
         "team": "Tigers",
         "record": "8-4",
-        "previous": 0,
+        "previous": 25,
         "firstPlaceVotes": 0
       }
     ],
@@ -7787,18 +7683,6 @@
         "diff": "+3"
       },
       {
-        "team": "Newcastle United",
-        "abbr": "NEW",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-        "w": "5",
-        "l": "4",
-        "t": "4",
-        "pct": "",
-        "gp": "13",
-        "points": "19",
-        "diff": "-1"
-      },
-      {
         "team": "Aston Villa",
         "abbr": "AVL",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
@@ -7811,15 +7695,27 @@
         "diff": "-2"
       },
       {
+        "team": "Newcastle United",
+        "abbr": "NEW",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+        "w": "5",
+        "l": "5",
+        "t": "4",
+        "pct": "",
+        "gp": "14",
+        "points": "19",
+        "diff": "-2"
+      },
+      {
         "team": "Everton",
         "abbr": "EVE",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
         "w": "4",
         "l": "4",
-        "t": "5",
+        "t": "6",
         "pct": "",
-        "gp": "13",
-        "points": "17",
+        "gp": "14",
+        "points": "18",
         "diff": "-3"
       },
       {
@@ -7852,10 +7748,10 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
         "w": "2",
         "l": "5",
-        "t": "6",
+        "t": "7",
         "pct": "",
-        "gp": "13",
-        "points": "12",
+        "gp": "14",
+        "points": "13",
         "diff": "-3"
       },
       {
@@ -7871,6 +7767,18 @@
         "diff": "-10"
       },
       {
+        "team": "Sunderland",
+        "abbr": "SUN",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+        "w": "3",
+        "l": "8",
+        "t": "3",
+        "pct": "",
+        "gp": "14",
+        "points": "12",
+        "diff": "-11"
+      },
+      {
         "team": "Manchester United",
         "abbr": "MAN",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
@@ -7880,18 +7788,6 @@
         "pct": "",
         "gp": "14",
         "points": "11",
-        "diff": "-12"
-      },
-      {
-        "team": "Sunderland",
-        "abbr": "SUN",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-        "w": "2",
-        "l": "8",
-        "t": "3",
-        "pct": "",
-        "gp": "13",
-        "points": "9",
         "diff": "-12"
       },
       {
