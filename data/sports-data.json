@@ -1,7 +1,7 @@
 {
   "version": "robust-v1",
   "season": 2026,
-  "generatedAt": "2026-12-12 01:52 AM CT",
+  "generatedAt": "2026-12-12 05:40 PM CT",
   "teams": [
     {
       "id": "payton",
@@ -4861,11 +4861,32 @@
       "name": "Liverpool",
       "abbr": "LFC",
       "color": "#d00027",
-      "record": "7-4-3",
+      "record": "7-5-3",
       "context": "Premier League",
       "homePriority": 6,
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
       "schedule": [
+        {
+          "id": "401878743",
+          "date": "Dec 12",
+          "time": "9:00 AM CT",
+          "start": "2026-12-12T09:00:00-06:00",
+          "opp": "Leeds United",
+          "ha": "HOME",
+          "tv": "",
+          "venue": "Anfield",
+          "detail": "https://www.espn.com/soccer/match/_/gameId/401878743/leeds-united-liverpool",
+          "status": "scheduled",
+          "_score": {
+            "our": "{'$ref': 'http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/eng.1/events/401878743/competitions/401878743/competitors/364/scores/38?lang=en&region=us', 'value': 0.0, 'displayValue': '0', 'winner': False, 'source': {'id': '38', 'description': 'SA.ENVOY'}}",
+            "opp": "{'$ref': 'http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/eng.1/events/401878743/competitions/401878743/competitors/357/scores/38?lang=en&region=us', 'value': 0.0, 'displayValue': '0', 'winner': False, 'source': {'id': '38', 'description': 'SA.ENVOY'}}",
+            "live": false,
+            "final": false,
+            "clock": "",
+            "period": ""
+          },
+          "event": "2026-27 English Premier League"
+        },
         {
           "id": "401879213",
           "date": "Dec 5",
@@ -7781,10 +7802,10 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
         "w": "8",
         "l": "3",
-        "t": "3",
+        "t": "4",
         "pct": "",
-        "gp": "14",
-        "points": "27",
+        "gp": "15",
+        "points": "28",
         "diff": "+10"
       },
       {
@@ -7793,11 +7814,23 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
         "w": "7",
         "l": "3",
-        "t": "4",
+        "t": "5",
         "pct": "",
-        "gp": "14",
-        "points": "25",
+        "gp": "15",
+        "points": "26",
         "diff": "+6"
+      },
+      {
+        "team": "Brentford",
+        "abbr": "BRE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+        "w": "6",
+        "l": "2",
+        "t": "7",
+        "pct": "",
+        "gp": "15",
+        "points": "25",
+        "diff": "+15"
       },
       {
         "team": "Brighton & Hove Albion",
@@ -7817,23 +7850,11 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
         "w": "6",
         "l": "3",
-        "t": "5",
+        "t": "6",
         "pct": "",
-        "gp": "14",
-        "points": "23",
+        "gp": "15",
+        "points": "24",
         "diff": "+7"
-      },
-      {
-        "team": "Brentford",
-        "abbr": "BRE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-        "w": "5",
-        "l": "2",
-        "t": "7",
-        "pct": "",
-        "gp": "14",
-        "points": "22",
-        "diff": "+13"
       },
       {
         "team": "Chelsea",
@@ -7841,10 +7862,10 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
         "w": "7",
         "l": "6",
-        "t": "1",
+        "t": "2",
         "pct": "",
-        "gp": "14",
-        "points": "22",
+        "gp": "15",
+        "points": "23",
         "diff": "+3"
       },
       {
@@ -7858,6 +7879,18 @@
         "gp": "14",
         "points": "22",
         "diff": "+3"
+      },
+      {
+        "team": "Newcastle United",
+        "abbr": "NEW",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+        "w": "6",
+        "l": "5",
+        "t": "4",
+        "pct": "",
+        "gp": "15",
+        "points": "22",
+        "diff": "+1"
       },
       {
         "team": "Hull City",
@@ -7890,18 +7923,6 @@
         "w": "4",
         "l": "3",
         "t": "7",
-        "pct": "",
-        "gp": "14",
-        "points": "19",
-        "diff": "-2"
-      },
-      {
-        "team": "Newcastle United",
-        "abbr": "NEW",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-        "w": "5",
-        "l": "5",
-        "t": "4",
         "pct": "",
         "gp": "14",
         "points": "19",
@@ -7948,24 +7969,12 @@
         "abbr": "FUL",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
         "w": "2",
-        "l": "5",
+        "l": "6",
         "t": "7",
         "pct": "",
-        "gp": "14",
+        "gp": "15",
         "points": "13",
-        "diff": "-3"
-      },
-      {
-        "team": "Ipswich Town",
-        "abbr": "IPS",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-        "w": "3",
-        "l": "8",
-        "t": "3",
-        "pct": "",
-        "gp": "14",
-        "points": "12",
-        "diff": "-10"
+        "diff": "-5"
       },
       {
         "team": "Sunderland",
@@ -7978,6 +7987,18 @@
         "gp": "14",
         "points": "12",
         "diff": "-11"
+      },
+      {
+        "team": "Ipswich Town",
+        "abbr": "IPS",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+        "w": "3",
+        "l": "9",
+        "t": "3",
+        "pct": "",
+        "gp": "15",
+        "points": "12",
+        "diff": "-13"
       },
       {
         "team": "Manchester United",
