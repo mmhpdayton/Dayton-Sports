@@ -1,7 +1,7 @@
 {
   "version": "robust-v1",
   "season": 2026,
-  "generatedAt": "2026-12-13 04:19 AM CT",
+  "generatedAt": "2026-12-13 08:01 PM CT",
   "teams": [
     {
       "id": "payton",
@@ -5738,7 +5738,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "Lambeau Field",
-          "detail": "https://www.espn.com/nfl/game/_/gameId/401873122/bills-packers",
+          "detail": "https://www.espn.com/nfl/game?gameId=401873122",
           "status": "scheduled",
           "_score": {
             "our": "",
@@ -6128,7 +6128,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Lambeau Field",
-          "detail": "https://www.espn.com/nfl/game/_/gameId/401873122/bills-packers",
+          "detail": "https://www.espn.com/nfl/game?gameId=401873122",
           "status": "scheduled",
           "_score": {
             "our": "",
@@ -6236,7 +6236,7 @@
       "name": "Indianapolis Colts",
       "abbr": "IND",
       "color": "#002c5f",
-      "record": "3-9",
+      "record": "4-9",
       "context": "AFC South",
       "homePriority": 10,
       "muted": true,
@@ -6523,8 +6523,8 @@
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873114/colts-eagles",
           "status": "scheduled",
           "_score": {
-            "our": "",
-            "opp": "",
+            "our": "{'value': 27.0, 'displayValue': '27'}",
+            "opp": "{'value': 0.0, 'displayValue': '0'}",
             "live": false,
             "final": false,
             "clock": "",
@@ -7788,13 +7788,13 @@
         "team": "Arsenal",
         "abbr": "ARS",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-        "w": "9",
+        "w": "10",
         "l": "1",
         "t": "4",
         "pct": "",
-        "gp": "14",
-        "points": "31",
-        "diff": "+10"
+        "gp": "15",
+        "points": "34",
+        "diff": "+13"
       },
       {
         "team": "Manchester City",
@@ -7807,6 +7807,18 @@
         "gp": "15",
         "points": "28",
         "diff": "+10"
+      },
+      {
+        "team": "Brighton & Hove Albion",
+        "abbr": "BHA",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+        "w": "8",
+        "l": "4",
+        "t": "3",
+        "pct": "",
+        "gp": "15",
+        "points": "27",
+        "diff": "+17"
       },
       {
         "team": "Liverpool",
@@ -7833,18 +7845,6 @@
         "diff": "+15"
       },
       {
-        "team": "Brighton & Hove Albion",
-        "abbr": "BHA",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-        "w": "7",
-        "l": "4",
-        "t": "3",
-        "pct": "",
-        "gp": "14",
-        "points": "24",
-        "diff": "+16"
-      },
-      {
         "team": "Leeds United",
         "abbr": "LEE",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
@@ -7869,16 +7869,16 @@
         "diff": "+3"
       },
       {
-        "team": "AFC Bournemouth",
-        "abbr": "BOU",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-        "w": "6",
-        "l": "4",
-        "t": "4",
+        "team": "Aston Villa",
+        "abbr": "AVL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+        "w": "5",
+        "l": "3",
+        "t": "7",
         "pct": "",
-        "gp": "14",
+        "gp": "15",
         "points": "22",
-        "diff": "+3"
+        "diff": "+4"
       },
       {
         "team": "Newcastle United",
@@ -7891,6 +7891,18 @@
         "gp": "15",
         "points": "22",
         "diff": "+1"
+      },
+      {
+        "team": "AFC Bournemouth",
+        "abbr": "BOU",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+        "w": "6",
+        "l": "5",
+        "t": "4",
+        "pct": "",
+        "gp": "15",
+        "points": "22",
+        "diff": "0"
       },
       {
         "team": "Hull City",
@@ -7917,40 +7929,16 @@
         "diff": "+3"
       },
       {
-        "team": "Aston Villa",
-        "abbr": "AVL",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-        "w": "4",
-        "l": "3",
-        "t": "7",
-        "pct": "",
-        "gp": "14",
-        "points": "19",
-        "diff": "-2"
-      },
-      {
         "team": "Everton",
         "abbr": "EVE",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
         "w": "4",
-        "l": "4",
+        "l": "5",
         "t": "6",
         "pct": "",
-        "gp": "14",
+        "gp": "15",
         "points": "18",
-        "diff": "-3"
-      },
-      {
-        "team": "Coventry City",
-        "abbr": "COV",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-        "w": "5",
-        "l": "9",
-        "t": "0",
-        "pct": "",
-        "gp": "14",
-        "points": "15",
-        "diff": "-11"
+        "diff": "-4"
       },
       {
         "team": "Nottingham Forest",
@@ -7958,11 +7946,23 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
         "w": "3",
         "l": "6",
-        "t": "5",
+        "t": "6",
         "pct": "",
-        "gp": "14",
-        "points": "14",
+        "gp": "15",
+        "points": "15",
         "diff": "-5"
+      },
+      {
+        "team": "Coventry City",
+        "abbr": "COV",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+        "w": "5",
+        "l": "10",
+        "t": "0",
+        "pct": "",
+        "gp": "15",
+        "points": "15",
+        "diff": "-17"
       },
       {
         "team": "Fulham",
@@ -7982,10 +7982,10 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
         "w": "3",
         "l": "8",
-        "t": "3",
+        "t": "4",
         "pct": "",
-        "gp": "14",
-        "points": "12",
+        "gp": "15",
+        "points": "13",
         "diff": "-11"
       },
       {
@@ -8005,24 +8005,24 @@
         "abbr": "MAN",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
         "w": "2",
-        "l": "7",
+        "l": "8",
         "t": "5",
         "pct": "",
-        "gp": "14",
+        "gp": "15",
         "points": "11",
-        "diff": "-12"
+        "diff": "-13"
       },
       {
         "team": "Crystal Palace",
         "abbr": "CRY",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-        "w": "2",
+        "w": "3",
         "l": "10",
         "t": "2",
         "pct": "",
-        "gp": "14",
-        "points": "8",
-        "diff": "-17"
+        "gp": "15",
+        "points": "11",
+        "diff": "-16"
       }
     ],
     "nfcNorth": [],
