@@ -1,7 +1,7 @@
 {
   "version": "robust-v1",
   "season": 2026,
-  "generatedAt": "2026-12-16 11:37 AM CT",
+  "generatedAt": "2026-12-16 05:33 PM CT",
   "teams": [
     {
       "id": "payton",
@@ -4216,7 +4216,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Fiserv Forum",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401883393",
+          "detail": "watchespn://showEvent?gameId=401883393&sourceLang=en",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 0.0, 'displayValue': '0'}",
@@ -4237,7 +4237,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Fiserv Forum",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401883551",
+          "detail": "",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4258,7 +4258,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Petersen Events Center",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401884084",
+          "detail": "watchespn://showEvent?gameId=401884084&sourceLang=en",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 1.0, 'displayValue': '1'}",
@@ -4279,7 +4279,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Petersen Events Center",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401884085",
+          "detail": "watchespn://showEvent?gameId=401884085&sourceLang=en",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 0.0, 'displayValue': '0'}",
@@ -4300,7 +4300,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401883554",
+          "detail": "",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4321,7 +4321,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401883264",
+          "detail": "",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4342,7 +4342,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Reed Arena",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401883529",
+          "detail": "watchespn://showEvent?gameId=401883529&sourceLang=en",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4363,7 +4363,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Gregory Gymnasium",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401883515",
+          "detail": "watchespn://showEvent?gameId=401883515&sourceLang=en",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 1.0, 'displayValue': '1'}",
@@ -4384,7 +4384,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401884086",
+          "detail": "",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4405,7 +4405,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401884087",
+          "detail": "",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4426,7 +4426,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401884088",
+          "detail": "",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4447,7 +4447,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Holloway Gymnasium",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401884089",
+          "detail": "",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4468,7 +4468,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401884090",
+          "detail": "",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4489,7 +4489,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Maturi Pavilion (MN)",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401884091",
+          "detail": "",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4510,7 +4510,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Huff Hall",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401884092",
+          "detail": "",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4531,7 +4531,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Bob Devaney Center",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401884093",
+          "detail": "",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 0.0, 'displayValue': '0'}",
@@ -4552,7 +4552,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401884154",
+          "detail": "",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4573,7 +4573,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Xtream Arena",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401884155",
+          "detail": "",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4594,7 +4594,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401884156",
+          "detail": "",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 2.0, 'displayValue': '2'}",
@@ -4615,7 +4615,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401884157",
+          "detail": "",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4636,7 +4636,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Galen Center",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401884158",
+          "detail": "",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4657,7 +4657,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Pauley Pavilion",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401884159",
+          "detail": "",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4678,7 +4678,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401884160",
+          "detail": "",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4699,7 +4699,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401884161",
+          "detail": "",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 2.0, 'displayValue': '2'}",
@@ -4720,7 +4720,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Jersey Mike’s Arena",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401903486",
+          "detail": "",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4741,7 +4741,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Covelli Center",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401884163",
+          "detail": "",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4762,7 +4762,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401884164",
+          "detail": "",
           "status": "final",
           "_score": {
             "our": "3",
@@ -4782,7 +4782,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "Fishers Event Center",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401931742",
+          "detail": "",
           "status": "final",
           "_score": {
             "our": "3",
@@ -4802,7 +4802,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Fishers Event Center",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401931744",
+          "detail": "",
           "status": "final",
           "_score": {
             "our": "3",
@@ -4822,7 +4822,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Fishers Event Center",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401931745",
+          "detail": "",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 0.0, 'displayValue': '0'}",
@@ -4843,7 +4843,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "sportscenter://x-callback-url/showGame?sportName=volleyball&leagueAbbrev=womens-college-volleyball&gameId=401933331",
+          "detail": "watchespn://showEvent?gameId=401933331&sourceLang=en",
           "status": "final",
           "_score": {
             "our": "3",
@@ -5758,7 +5758,7 @@
           "start": "2026-12-20T12:00:00-06:00",
           "opp": "Miami Dolphins",
           "ha": "HOME",
-          "tv": "FOX / CBS",
+          "tv": "",
           "venue": "Lambeau Field",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873133/dolphins-packers",
           "status": "scheduled",
@@ -5780,7 +5780,7 @@
           "start": "2026-12-25T12:00:00-06:00",
           "opp": "Chicago Bears",
           "ha": "AWAY",
-          "tv": "ESPN / ABC / FOX",
+          "tv": "",
           "venue": "Soldier Field",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873141/packers-bears",
           "status": "scheduled",
@@ -5802,7 +5802,7 @@
           "start": "2027-01-04T19:15:00-06:00",
           "opp": "Houston Texans",
           "ha": "HOME",
-          "tv": "ESPN / ESPN+ / NBC",
+          "tv": "",
           "venue": "Lambeau Field",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873171/texans-packers",
           "status": "scheduled",
@@ -6170,7 +6170,7 @@
           "start": "2026-12-25T15:30:00-06:00",
           "opp": "Denver Broncos",
           "ha": "AWAY",
-          "tv": "ESPN / ABC / FOX",
+          "tv": "",
           "venue": "Empower Field at Mile High",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873142/bills-broncos",
           "status": "scheduled",
@@ -6192,7 +6192,7 @@
           "start": "2027-01-03T12:00:00-06:00",
           "opp": "Miami Dolphins",
           "ha": "AWAY",
-          "tv": "ESPN2 / ESPN+ / ABC",
+          "tv": "",
           "venue": "Hard Rock Stadium",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873161/bills-dolphins",
           "status": "scheduled",
@@ -6540,7 +6540,7 @@
           "start": "2026-12-20T12:00:00-06:00",
           "opp": "Tennessee Titans",
           "ha": "AWAY",
-          "tv": "FOX / CBS",
+          "tv": "",
           "venue": "Nissan Stadium",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873131/colts-titans",
           "status": "scheduled",
@@ -6562,7 +6562,7 @@
           "start": "2026-12-26T15:30:00-06:00",
           "opp": "Cincinnati Bengals",
           "ha": "HOME",
-          "tv": "ESPN / ESPN+ / ABC",
+          "tv": "",
           "venue": "Lucas Oil Stadium",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts",
           "status": "scheduled",
@@ -6584,7 +6584,7 @@
           "start": "2027-01-03T12:00:00-06:00",
           "opp": "Cleveland Browns",
           "ha": "AWAY",
-          "tv": "ESPN2 / ESPN+ / ABC",
+          "tv": "",
           "venue": "Huntington Bank Field",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873162/colts-browns",
           "status": "scheduled",
