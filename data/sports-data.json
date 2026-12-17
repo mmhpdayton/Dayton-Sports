@@ -1,7 +1,7 @@
 {
   "version": "robust-v1",
   "season": 2026,
-  "generatedAt": "2026-12-17 10:47 AM CT",
+  "generatedAt": "2026-12-17 02:50 PM CT",
   "teams": [
     {
       "id": "payton",
@@ -4216,7 +4216,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Fiserv Forum",
-          "detail": "watchespn://showEvent?gameId=401883393&sourceLang=en",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401883393",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 0.0, 'displayValue': '0'}",
@@ -4237,7 +4237,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Fiserv Forum",
-          "detail": "",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401883551",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4258,7 +4258,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Petersen Events Center",
-          "detail": "watchespn://showEvent?gameId=401884084&sourceLang=en",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401884084",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 1.0, 'displayValue': '1'}",
@@ -4279,7 +4279,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Petersen Events Center",
-          "detail": "watchespn://showEvent?gameId=401884085&sourceLang=en",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401884085",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 0.0, 'displayValue': '0'}",
@@ -4300,7 +4300,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401883554",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4321,7 +4321,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401883264",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4342,7 +4342,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Reed Arena",
-          "detail": "watchespn://showEvent?gameId=401883529&sourceLang=en",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401883529",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4363,7 +4363,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Gregory Gymnasium",
-          "detail": "watchespn://showEvent?gameId=401883515&sourceLang=en",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401883515",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 1.0, 'displayValue': '1'}",
@@ -4384,7 +4384,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401884086",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4405,7 +4405,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401884087",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4426,7 +4426,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401884088",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4447,7 +4447,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Holloway Gymnasium",
-          "detail": "",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401884089",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4468,7 +4468,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401884090",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4489,7 +4489,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Maturi Pavilion (MN)",
-          "detail": "",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401884091",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4510,7 +4510,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Huff Hall",
-          "detail": "",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401884092",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4531,7 +4531,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Bob Devaney Center",
-          "detail": "",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401884093",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 0.0, 'displayValue': '0'}",
@@ -4552,7 +4552,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401884154",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4573,7 +4573,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Xtream Arena",
-          "detail": "",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401884155",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4594,7 +4594,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401884156",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 2.0, 'displayValue': '2'}",
@@ -4615,7 +4615,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401884157",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4636,7 +4636,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Galen Center",
-          "detail": "",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401884158",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4657,7 +4657,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Pauley Pavilion",
-          "detail": "",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401884159",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4678,7 +4678,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401884160",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4699,7 +4699,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401884161",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 2.0, 'displayValue': '2'}",
@@ -4720,7 +4720,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Jersey Mike’s Arena",
-          "detail": "",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401903486",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4741,7 +4741,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Covelli Center",
-          "detail": "",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401884163",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 3.0, 'displayValue': '3'}",
@@ -4762,7 +4762,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401884164",
           "status": "final",
           "_score": {
             "our": "3",
@@ -4782,7 +4782,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "Fishers Event Center",
-          "detail": "",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401931742",
           "status": "final",
           "_score": {
             "our": "3",
@@ -4802,7 +4802,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Fishers Event Center",
-          "detail": "",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401931744",
           "status": "final",
           "_score": {
             "our": "3",
@@ -4822,7 +4822,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Fishers Event Center",
-          "detail": "",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401931745",
           "status": "scheduled",
           "_score": {
             "our": "{'value': 0.0, 'displayValue': '0'}",
@@ -4843,7 +4843,7 @@
           "ha": "HOME",
           "tv": "",
           "venue": "UW Field House",
-          "detail": "watchespn://showEvent?gameId=401933331&sourceLang=en",
+          "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401933331",
           "status": "final",
           "_score": {
             "our": "3",
@@ -6540,7 +6540,7 @@
           "start": "2026-12-20T12:00:00-06:00",
           "opp": "Tennessee Titans",
           "ha": "AWAY",
-          "tv": "FOX / CBS",
+          "tv": "",
           "venue": "Nissan Stadium",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873131/colts-titans",
           "status": "scheduled",
@@ -6562,7 +6562,7 @@
           "start": "2026-12-26T15:30:00-06:00",
           "opp": "Cincinnati Bengals",
           "ha": "HOME",
-          "tv": "ESPN / ESPN+ / ABC",
+          "tv": "",
           "venue": "Lucas Oil Stadium",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts",
           "status": "scheduled",
@@ -6584,7 +6584,7 @@
           "start": "2027-01-03T12:00:00-06:00",
           "opp": "Cleveland Browns",
           "ha": "AWAY",
-          "tv": "ESPN2 / ESPN+ / ABC",
+          "tv": "",
           "venue": "Huntington Bank Field",
           "detail": "https://www.espn.com/nfl/game/_/gameId/401873162/colts-browns",
           "status": "scheduled",
