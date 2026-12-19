@@ -1,7 +1,7 @@
 {
   "version": "robust-v1",
   "season": 2026,
-  "generatedAt": "2026-12-19 04:34 AM CT",
+  "generatedAt": "2026-12-19 09:35 AM CT",
   "teams": [
     {
       "id": "payton",
@@ -7837,12 +7837,24 @@
         "abbr": "BRE",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
         "w": "6",
-        "l": "2",
+        "l": "3",
         "t": "7",
         "pct": "",
-        "gp": "15",
+        "gp": "16",
         "points": "25",
-        "diff": "+15"
+        "diff": "+12"
+      },
+      {
+        "team": "Newcastle United",
+        "abbr": "NEW",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+        "w": "7",
+        "l": "5",
+        "t": "4",
+        "pct": "",
+        "gp": "16",
+        "points": "25",
+        "diff": "+4"
       },
       {
         "team": "Hull City",
@@ -7891,18 +7903,6 @@
         "gp": "15",
         "points": "22",
         "diff": "+4"
-      },
-      {
-        "team": "Newcastle United",
-        "abbr": "NEW",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-        "w": "6",
-        "l": "5",
-        "t": "4",
-        "pct": "",
-        "gp": "15",
-        "points": "22",
-        "diff": "+1"
       },
       {
         "team": "AFC Bournemouth",
