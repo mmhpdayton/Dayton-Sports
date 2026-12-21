@@ -1,7 +1,7 @@
 {
   "version": "robust-v1",
   "season": 2026,
-  "generatedAt": "2026-12-21 05:29 AM CT",
+  "generatedAt": "2026-12-21 02:24 PM CT",
   "teams": [
     {
       "id": "payton",
@@ -4742,16 +4742,15 @@
           "tv": "",
           "venue": "Covelli Center",
           "detail": "https://www.espn.com/womens-college-volleyball/game/_/gameId/401884163",
-          "status": "scheduled",
+          "status": "final",
           "_score": {
-            "our": "{'value': 3.0, 'displayValue': '3'}",
-            "opp": "{'value': 1.0, 'displayValue': '1'}",
+            "our": "3",
+            "opp": "1",
             "live": false,
-            "final": false,
-            "clock": "",
-            "period": ""
+            "final": true
           },
-          "event": "Regular Season"
+          "event": "Regular Season",
+          "result": "W 3–1"
         },
         {
           "id": "401884164",
@@ -7348,80 +7347,80 @@
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 1,
-        "team": "Cornhuskers",
-        "record": "31-0",
-        "previous": 1,
+        "team": "Panthers",
+        "record": "35-1",
+        "previous": 2,
         "firstPlaceVotes": 63
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 2,
-        "team": "Panthers",
-        "record": "29-1",
-        "previous": 2,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AVCA Division I Women's Top 25 Poll",
-        "rank": 3,
         "team": "Cardinals",
-        "record": "28-4",
-        "previous": 4,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AVCA Division I Women's Top 25 Poll",
-        "rank": 4,
-        "team": "Wildcats",
-        "record": "23-5",
-        "previous": 5,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AVCA Division I Women's Top 25 Poll",
-        "rank": 5,
-        "team": "Mustangs",
-        "record": "25-5",
+        "record": "33-5",
         "previous": 3,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
-        "rank": 6,
-        "team": "Gators",
-        "record": "23-3",
-        "previous": 6,
+        "rank": 3,
+        "team": "Cornhuskers",
+        "record": "34-1",
+        "previous": 1,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
-        "rank": 7,
-        "team": "Badgers",
-        "record": "22-8",
-        "previous": 8,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AVCA Division I Women's Top 25 Poll",
-        "rank": 8,
-        "team": "Sun Devils",
-        "record": "25-4",
+        "rank": 4,
+        "team": "Nittany Lions",
+        "record": "27-7",
         "previous": 9,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
-        "rank": 9,
-        "team": "Nittany Lions",
-        "record": "23-6",
+        "rank": 5,
+        "team": "Badgers",
+        "record": "26-9",
         "previous": 7,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "AVCA Division I Women's Top 25 Poll",
+        "rank": 6,
+        "team": "Wildcats",
+        "record": "26-6",
+        "previous": 4,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "AVCA Division I Women's Top 25 Poll",
+        "rank": 7,
+        "team": "Mustangs",
+        "record": "28-6",
+        "previous": 5,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "AVCA Division I Women's Top 25 Poll",
+        "rank": 8,
+        "team": "Gators",
+        "record": "26-4",
+        "previous": 6,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "AVCA Division I Women's Top 25 Poll",
+        "rank": 9,
+        "team": "Sun Devils",
+        "record": "27-5",
+        "previous": 8,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 10,
         "team": "Cougars",
-        "record": "25-2",
+        "record": "27-3",
         "previous": 10,
         "firstPlaceVotes": 0
       },
@@ -7429,7 +7428,7 @@
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 11,
         "team": "Volunteers",
-        "record": "22-6",
+        "record": "24-7",
         "previous": 11,
         "firstPlaceVotes": 0
       },
@@ -7437,7 +7436,7 @@
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 12,
         "team": "Boilermakers",
-        "record": "20-9",
+        "record": "22-10",
         "previous": 12,
         "firstPlaceVotes": 0
       },
@@ -7445,104 +7444,104 @@
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 13,
         "team": "Ducks",
-        "record": "23-5",
+        "record": "25-6",
         "previous": 13,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 14,
-        "team": "Commodores",
-        "record": "22-4",
-        "previous": 14,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AVCA Division I Women's Top 25 Poll",
-        "rank": 15,
         "team": "Longhorns",
-        "record": "15-9",
+        "record": "17-10",
         "previous": 15,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
-        "rank": 16,
+        "rank": 15,
         "team": "Jayhawks",
-        "record": "21-7",
+        "record": "19-12",
         "previous": 16,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
+        "rank": 16,
+        "team": "Hoosiers",
+        "record": "19-12",
+        "previous": 19,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 17,
-        "team": "Horned Frogs",
-        "record": "21-8",
-        "previous": 17,
+        "team": "Commodores",
+        "record": "23-5",
+        "previous": 14,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 18,
-        "team": "Golden Gophers",
-        "record": "18-9",
-        "previous": 18,
+        "team": "Horned Frogs",
+        "record": "22-9",
+        "previous": 17,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 19,
-        "team": "Hoosiers",
-        "record": "17-11",
-        "previous": 21,
+        "team": "Golden Gophers",
+        "record": "19-10",
+        "previous": 18,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 20,
         "team": "Tar Heels",
-        "record": "20-8",
-        "previous": 19,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AVCA Division I Women's Top 25 Poll",
-        "rank": 21,
-        "team": "Bears",
-        "record": "18-10",
+        "record": "21-9",
         "previous": 20,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
-        "rank": 22,
+        "rank": 21,
         "team": "Aggies",
-        "record": "16-12",
+        "record": "17-13",
         "previous": 22,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
-        "rank": 23,
-        "team": "Huskies",
-        "record": "19-9",
-        "previous": 23,
-        "firstPlaceVotes": 0
-      },
-      {
-        "poll": "AVCA Division I Women's Top 25 Poll",
-        "rank": 24,
+        "rank": 22,
         "team": "Cardinal",
-        "record": "20-10",
+        "record": "21-11",
         "previous": 24,
         "firstPlaceVotes": 0
       },
       {
         "poll": "AVCA Division I Women's Top 25 Poll",
+        "rank": 23,
+        "team": "Fighting Illini",
+        "record": "20-12",
+        "previous": 0,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "AVCA Division I Women's Top 25 Poll",
+        "rank": 24,
+        "team": "Huskies",
+        "record": "20-10",
+        "previous": 23,
+        "firstPlaceVotes": 0
+      },
+      {
+        "poll": "AVCA Division I Women's Top 25 Poll",
         "rank": 25,
-        "team": "Bruins",
+        "team": "Bears",
         "record": "18-11",
-        "previous": 25,
+        "previous": 21,
         "firstPlaceVotes": 0
       },
       {
