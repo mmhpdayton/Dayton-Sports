@@ -1,7 +1,7 @@
 {
   "version": "robust-v1",
   "season": 2026,
-  "generatedAt": "2026-12-21 02:24 PM CT",
+  "generatedAt": "2026-12-21 08:17 PM CT",
   "teams": [
     {
       "id": "payton",
@@ -7877,6 +7877,18 @@
         "diff": "+12"
       },
       {
+        "team": "Aston Villa",
+        "abbr": "AVL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+        "w": "6",
+        "l": "3",
+        "t": "7",
+        "pct": "",
+        "gp": "16",
+        "points": "25",
+        "diff": "+6"
+      },
+      {
         "team": "Newcastle United",
         "abbr": "NEW",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
@@ -7905,12 +7917,12 @@
         "abbr": "CHE",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
         "w": "7",
-        "l": "6",
+        "l": "7",
         "t": "2",
         "pct": "",
-        "gp": "15",
+        "gp": "16",
         "points": "23",
-        "diff": "+3"
+        "diff": "+1"
       },
       {
         "team": "AFC Bournemouth",
@@ -7923,18 +7935,6 @@
         "gp": "16",
         "points": "23",
         "diff": "0"
-      },
-      {
-        "team": "Aston Villa",
-        "abbr": "AVL",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-        "w": "5",
-        "l": "3",
-        "t": "7",
-        "pct": "",
-        "gp": "15",
-        "points": "22",
-        "diff": "+4"
       },
       {
         "team": "Tottenham Hotspur",
