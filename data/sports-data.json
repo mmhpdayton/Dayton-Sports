@@ -1,7 +1,7 @@
 {
   "version": "robust-v1",
   "season": 2026,
-  "generatedAt": "2026-12-25 08:41 AM CT",
+  "generatedAt": "2026-12-25 02:14 PM CT",
   "teams": [
     {
       "id": "payton",
@@ -5802,7 +5802,7 @@
           "ha": "AWAY",
           "tv": "",
           "venue": "Soldier Field",
-          "detail": "https://www.espn.com/nfl/game/_/gameId/401873141/packers-bears",
+          "detail": "https://www.espn.com/nfl/game?gameId=401873141",
           "status": "scheduled",
           "_score": {
             "our": "",
