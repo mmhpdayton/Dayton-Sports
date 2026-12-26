@@ -1,7 +1,7 @@
 {
   "version": "robust-v1",
   "season": 2026,
-  "generatedAt": "2026-12-26 11:54 AM CT",
+  "generatedAt": "2026-12-26 03:21 PM CT",
   "teams": [
     {
       "id": "payton",
@@ -4860,11 +4860,32 @@
       "name": "Liverpool",
       "abbr": "LFC",
       "color": "#d00027",
-      "record": "8-5-3",
+      "record": "8-6-3",
       "context": "Premier League",
       "homePriority": 6,
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
       "schedule": [
+        {
+          "id": "401878733",
+          "date": "Dec 26",
+          "time": "11:30 AM CT",
+          "start": "2026-12-26T11:30:00-06:00",
+          "opp": "Hull City",
+          "ha": "AWAY",
+          "tv": "",
+          "venue": "The MKM Stadium",
+          "detail": "https://www.espn.com/soccer/match/_/gameId/401878733/liverpool-hull-city",
+          "status": "scheduled",
+          "_score": {
+            "our": "{'$ref': 'http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/eng.1/events/401878733/competitions/401878733/competitors/364/scores/38?lang=en&region=us', 'value': 1.0, 'displayValue': '1', 'winner': False, 'source': {'id': '38', 'description': 'SA.ENVOY'}}",
+            "opp": "{'$ref': 'http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/eng.1/events/401878733/competitions/401878733/competitors/306/scores/38?lang=en&region=us', 'value': 1.0, 'displayValue': '1', 'winner': False, 'source': {'id': '38', 'description': 'SA.ENVOY'}}",
+            "live": false,
+            "final": false,
+            "clock": "",
+            "period": ""
+          },
+          "event": "2026-27 English Premier League"
+        },
         {
           "id": "401879200",
           "date": "Dec 19",
@@ -7846,10 +7867,10 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
         "w": "8",
         "l": "3",
-        "t": "5",
+        "t": "6",
         "pct": "",
-        "gp": "16",
-        "points": "29",
+        "gp": "17",
+        "points": "30",
         "diff": "+7"
       },
       {
@@ -7889,6 +7910,18 @@
         "diff": "+12"
       },
       {
+        "team": "Hull City",
+        "abbr": "HUL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+        "w": "6",
+        "l": "4",
+        "t": "7",
+        "pct": "",
+        "gp": "17",
+        "points": "25",
+        "diff": "+6"
+      },
+      {
         "team": "Newcastle United",
         "abbr": "NEW",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
@@ -7899,18 +7932,6 @@
         "gp": "16",
         "points": "25",
         "diff": "+4"
-      },
-      {
-        "team": "Hull City",
-        "abbr": "HUL",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-        "w": "6",
-        "l": "4",
-        "t": "6",
-        "pct": "",
-        "gp": "16",
-        "points": "24",
-        "diff": "+6"
       },
       {
         "team": "Chelsea",
