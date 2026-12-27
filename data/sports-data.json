@@ -1,7 +1,7 @@
 {
   "version": "robust-v1",
   "season": 2026,
-  "generatedAt": "2026-12-27 12:56 PM CT",
+  "generatedAt": "2026-12-27 04:46 PM CT",
   "teams": [
     {
       "id": "payton",
@@ -7831,10 +7831,10 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
         "w": "11",
         "l": "1",
-        "t": "4",
+        "t": "5",
         "pct": "",
-        "gp": "16",
-        "points": "37",
+        "gp": "17",
+        "points": "38",
         "diff": "+14"
       },
       {
@@ -8042,6 +8042,18 @@
         "diff": "-12"
       },
       {
+        "team": "Crystal Palace",
+        "abbr": "CRY",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+        "w": "3",
+        "l": "10",
+        "t": "4",
+        "pct": "",
+        "gp": "17",
+        "points": "13",
+        "diff": "-16"
+      },
+      {
         "team": "Ipswich Town",
         "abbr": "IPS",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
@@ -8052,18 +8064,6 @@
         "gp": "17",
         "points": "13",
         "diff": "-17"
-      },
-      {
-        "team": "Crystal Palace",
-        "abbr": "CRY",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-        "w": "3",
-        "l": "10",
-        "t": "3",
-        "pct": "",
-        "gp": "16",
-        "points": "12",
-        "diff": "-16"
       }
     ],
     "nfcNorth": [],
