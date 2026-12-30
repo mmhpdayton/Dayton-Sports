@@ -1,7 +1,7 @@
 {
   "version": "robust-v1",
   "season": 2026,
-  "generatedAt": "2026-12-29 12:56 PM CT",
+  "generatedAt": "2026-12-29 06:07 PM CT",
   "teams": [
     {
       "id": "payton",
@@ -7843,10 +7843,10 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
         "w": "10",
         "l": "3",
-        "t": "4",
+        "t": "5",
         "pct": "",
-        "gp": "17",
-        "points": "34",
+        "gp": "18",
+        "points": "35",
         "diff": "+12"
       },
       {
@@ -7855,11 +7855,23 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
         "w": "10",
         "l": "4",
-        "t": "3",
+        "t": "4",
         "pct": "",
-        "gp": "17",
-        "points": "33",
+        "gp": "18",
+        "points": "34",
         "diff": "+25"
+      },
+      {
+        "team": "Leeds United",
+        "abbr": "LEE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+        "w": "8",
+        "l": "4",
+        "t": "6",
+        "pct": "",
+        "gp": "18",
+        "points": "30",
+        "diff": "+13"
       },
       {
         "team": "Liverpool",
@@ -7883,18 +7895,6 @@
         "pct": "",
         "gp": "17",
         "points": "28",
-        "diff": "+8"
-      },
-      {
-        "team": "Leeds United",
-        "abbr": "LEE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-        "w": "7",
-        "l": "4",
-        "t": "6",
-        "pct": "",
-        "gp": "17",
-        "points": "27",
         "diff": "+8"
       },
       {
@@ -7922,18 +7922,6 @@
         "diff": "+3"
       },
       {
-        "team": "Hull City",
-        "abbr": "HUL",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-        "w": "6",
-        "l": "4",
-        "t": "7",
-        "pct": "",
-        "gp": "17",
-        "points": "25",
-        "diff": "+6"
-      },
-      {
         "team": "Newcastle United",
         "abbr": "NEW",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
@@ -7946,15 +7934,27 @@
         "diff": "+3"
       },
       {
+        "team": "Hull City",
+        "abbr": "HUL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+        "w": "6",
+        "l": "5",
+        "t": "7",
+        "pct": "",
+        "gp": "18",
+        "points": "25",
+        "diff": "+1"
+      },
+      {
         "team": "Tottenham Hotspur",
         "abbr": "TOT",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
         "w": "6",
         "l": "6",
-        "t": "5",
+        "t": "6",
         "pct": "",
-        "gp": "17",
-        "points": "23",
+        "gp": "18",
+        "points": "24",
         "diff": "+1"
       },
       {
@@ -7970,6 +7970,18 @@
         "diff": "-1"
       },
       {
+        "team": "Everton",
+        "abbr": "EVE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+        "w": "4",
+        "l": "7",
+        "t": "7",
+        "pct": "",
+        "gp": "18",
+        "points": "19",
+        "diff": "-7"
+      },
+      {
         "team": "Nottingham Forest",
         "abbr": "NFO",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
@@ -7980,18 +7992,6 @@
         "gp": "17",
         "points": "18",
         "diff": "-6"
-      },
-      {
-        "team": "Everton",
-        "abbr": "EVE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-        "w": "4",
-        "l": "7",
-        "t": "6",
-        "pct": "",
-        "gp": "17",
-        "points": "18",
-        "diff": "-7"
       },
       {
         "team": "Sunderland",
